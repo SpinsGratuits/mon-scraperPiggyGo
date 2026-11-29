@@ -1,11 +1,20 @@
 [
     {
-        "date_scraping": "29/11/2026 @ 05:06",
-        "date_scraping1": "29/11/2026 @ 05:06",
+        "date_scraping": "29/11/2026 @ 11:06",
+        "date_scraping1": "29/11/2026 @ 11:06",
         "date": "29/11/2026",
-        "heure": "05:06",
+        "heure": "11:06",
         "recompense": "Dices et Rewards",
-        "lienurl": "https://piggygo-jy.forevernine.com/fanpage?code=HJK3SRNY&channel=1",
+        "lienurl": "https://piggygo-jy.forevernine.com/fanpage?code=XJ6T90Q5&channel=1",
+        "badge": "NEW"
+    },
+    {
+        "date_scraping": "29/11/2026 @ 11:06",
+        "date_scraping1": "29/11/2026 @ 11:06",
+        "date": "29/11/2026",
+        "heure": "11:06",
+        "recompense": "Dices et Rewards",
+        "lienurl": "https://piggygo-jy.forevernine.com/fanpage?code=XJ6T90Q5&channel=4",
         "badge": "NEW"
     },
     {
@@ -14,8 +23,17 @@
         "date": "29/11/2026",
         "heure": "05:06",
         "recompense": "Dices et Rewards",
+        "lienurl": "https://piggygo-jy.forevernine.com/fanpage?code=HJK3SRNY&channel=1",
+        "badge": ""
+    },
+    {
+        "date_scraping": "29/11/2026 @ 05:06",
+        "date_scraping1": "29/11/2026 @ 05:06",
+        "date": "29/11/2026",
+        "heure": "05:06",
+        "recompense": "Dices et Rewards",
         "lienurl": "https://piggygo-jy.forevernine.com/fanpage?code=HJK3SRNY&channel=4",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "date_scraping": "28/11/2026 @ 13:00",
